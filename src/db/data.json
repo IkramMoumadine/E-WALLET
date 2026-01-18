@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "ahmed@gmail.com",
+      "nom": "ahmed",
+      "password": "1111",
+      "solde": 10000,
+      "cartes": [],
+      "transactions": []
+    }
+  ]
+}
